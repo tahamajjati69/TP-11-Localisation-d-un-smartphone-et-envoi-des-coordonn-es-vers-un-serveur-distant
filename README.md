@@ -1,4 +1,3 @@
-<img width="927" height="577" alt="image" src="https://github.com/user-attachments/assets/cc07a5a7-adc4-4e8c-b615-b25f6bc031ed" /># TP 11 — Localisation Smartphone Android
 ## Description
 * récupérer la position GPS du téléphone ;
 * afficher la latitude et la longitude ;
